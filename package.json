@@ -1,0 +1,27 @@
+{
+  "name": "interntrack",
+  "productName": "InternTrack",
+  "version": "1.0.0",
+  "description": "InternTrack - Internship Attendance Management System",
+  "main": "main.js",
+  "type": "commonjs",
+  "author": "",
+  "license": "ISC",
+  "scripts": {
+    "start": "node .\\scripts\\start-electron.js",
+    "dist:app": "electron-builder --config electron-builder.app.json",
+    "dist:server": "electron-builder --config electron-builder.server.json",
+    "hal:bundle-cache": "powershell -ExecutionPolicy Bypass -File .\\scripts\\prepare-offline-cache.ps1",
+    "hal:install": "powershell -ExecutionPolicy Bypass -File .\\scripts\\install-hal.ps1"
+  },
+  "dependencies": {
+    "exceljs": "^4.4.0",
+    "face-api.js": "^0.22.2",
+    "mysql2": "^3.16.3",
+    "xlsx": "^0.18.5"
+  },
+  "devDependencies": {
+    "electron": "^40.2.1",
+    "electron-builder": "^26.7.0"
+  }
+}

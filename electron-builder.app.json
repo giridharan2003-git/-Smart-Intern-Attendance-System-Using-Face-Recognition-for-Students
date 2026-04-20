@@ -1,0 +1,32 @@
+{
+  "appId": "com.interntrack.app",
+  "productName": "HAL Attendance System",
+  "directories": {
+    "output": "dist/app"
+  },
+  "files": [
+    "**/*",
+    "!dist/**",
+    "!reports/**",
+    "!faces/**",
+    "!.git/**"
+  ],
+  "extraMetadata": {
+    "defaultServerOnly": false
+  },
+  "win": {
+    "icon": "frontend/assets/icon.ico",
+    "signAndEditExecutable": false,
+    "target": [
+      {
+        "target": "nsis",
+        "arch": [
+          "x64"
+        ]
+      }
+    ]
+  },
+  "nsis": {
+    "artifactName": "HAL-Attendance-System-Setup-${version}.${ext}"
+  }
+}

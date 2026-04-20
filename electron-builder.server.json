@@ -1,0 +1,31 @@
+{
+  "appId": "com.interntrack.server",
+  "productName": "InternTrack Server",
+  "directories": {
+    "output": "dist/server"
+  },
+  "files": [
+    "**/*",
+    "!dist/**",
+    "!reports/**",
+    "!faces/**",
+    "!.git/**"
+  ],
+  "extraMetadata": {
+    "defaultServerOnly": true
+  },
+  "win": {
+    "icon": "frontend/assets/icon.ico",
+    "target": [
+      {
+        "target": "nsis",
+        "arch": [
+          "x64"
+        ]
+      }
+    ]
+  },
+  "nsis": {
+    "artifactName": "InternTrack-Server-Setup-${version}.${ext}"
+  }
+}
